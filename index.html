@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หน้าเว็บทดสอบสุดเจ๋ง</title>
+    <style>
+        /* CSS สำหรับตกแต่ง */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji';
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+
+        header {
+            background: #2c3e50;
+            color: #ffffff;
+            padding: 2rem 1rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+        }
+
+        h1 { margin: 0; font-size: 2.5rem; }
+        h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
+
+        p { margin-bottom: 1.5rem; }
+
+        .btn {
+            display: inline-block;
+            background: #3498db;
+            color: #fff;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 30px;
+            transition: all 0.3s ease;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #2980b9;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(52, 152, 219, 0.3);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+            color: #777;
+        }
+
+        /* สำหรับหน้าจอเล็ก */
+        @media (max-width: 600px) {
+            .container { margin: 1rem; padding: 1.5rem; }
+            h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>สวัสดีครับ! 👋</h1>
+        <p>ยินดีต้อนรับเข้าสู่หน้าเว็บทดสอบของผม</p>
+    </header>
+
+    <div class="container">
+        <h2>เกี่ยวกับหน้านี้</h2>
+        <p>นี่คือตัวอย่างการสร้างหน้าเว็บแบบง่ายๆ โดยใช้ <strong>HTML5</strong> และ <strong>CSS3</strong> เพื่อทดสอบการแสดงผล โครงสร้างประกอบด้วยส่วนหัว เนื้อหา และส่วนท้ายที่จัดวางอย่างเป็นระเบียบ</p>
+        
+        <h2>ฟีเจอร์ที่น่าสนใจ</h2>
+        <ul>
+            <li>รองรับการแสดงผลบนมือถือ (Responsive Design)</li>
+            <li>ใช้ฟอนต์ที่อ่านง่าย สบายตา</li>
+            <li>ปุ่มกดมีเอฟเฟกต์โต้ตอบเมื่อนำเมาส์ไปวาง</li>
+        </ul>
+
+        <div style="text-align: center; margin-top: 2rem;">
+            <a href="#" class="btn" onclick="alert('คุณคลิกปุ่มทดสอบแล้ว!')">ลองคลิกตรงนี้สิ</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 สร้างด้วยความตั้งใจ โดย Gemini</p>
+    </footer>
+
+</body>
+</html>
